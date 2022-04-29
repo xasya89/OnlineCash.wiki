@@ -1,4 +1,4 @@
-`UPDATE stocktakingsummarygoods s INNER JOIN goodcountbalancecurrents b
+`SQL UPDATE stocktakingsummarygoods s INNER JOIN goodcountbalancecurrents b
 ON s.GoodId=b.GoodId 
 SET b.Count=s.CountFact
  WHERE s.StocktakingId=33 `
